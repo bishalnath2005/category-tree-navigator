@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { TreePine, Sparkles, Zap, Package } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Index = () => {
   return (
@@ -65,13 +66,15 @@ const Index = () => {
 
           {/* CTA Button */}
           <div className="text-center">
-            <Button 
-              size="lg" 
-              className="gradient-primary text-lg px-8 py-6 rounded-xl hover:scale-105 transition-all shadow-lg hover:shadow-xl shadow-primary/20 hover:shadow-primary/40 border-0"
-            >
-              <span className="mr-2">Enter Product Categories</span>
-              <Sparkles className="w-5 h-5" />
-            </Button>
+            <Link to="/categories">
+              <Button 
+                size="lg" 
+                className="gradient-primary text-lg px-8 py-6 rounded-xl hover:scale-105 transition-all shadow-lg hover:shadow-xl shadow-primary/20 hover:shadow-primary/40 border-0"
+              >
+                <span className="mr-2">Enter Product Categories</span>
+                <Sparkles className="w-5 h-5" />
+              </Button>
+            </Link>
             <p className="text-sm text-muted-foreground mt-4">
               Click to explore the complete category tree
             </p>
